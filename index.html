@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Green Valley Park</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f8f3;
+            color: #333;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: #1b5e20;
+            color: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            font-size: 25px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav ul li a:hover {
+            color: #c8e6c9;
+        }
+
+        /* Hero */
+        .hero {
+            height: 500px;
+            background: linear-gradient(
+                rgba(0, 0, 0, 0.45),
+                rgba(0, 0, 0, 0.45)
+            ),
+            url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e")
+            center/cover;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero-content h1 {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        .hero-content p {
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 13px 25px;
+            background-color: #43a047;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background-color: #2e7d32;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            color: #1b5e20;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        /* About */
+        .about {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about img {
+            width: 45%;
+            border-radius: 10px;
+        }
+
+        .about-text {
+            flex: 1;
+            line-height: 1.8;
+        }
+
+        /* Attractions */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h3 {
+            color: #2e7d32;
+            margin-bottom: 10px;
+        }
+
+        .card-content p {
+            line-height: 1.6;
+        }
+
+        /* Timings */
+        .timing {
+            background-color: #e8f5e9;
+            text-align: center;
+        }
+
+        .timing-box {
+            background-color: white;
+            max-width: 600px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .timing-box p {
+            margin: 12px 0;
+            font-size: 18px;
+        }
+
+        /* Contact */
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 10px 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero-content h1 {
+                font-size: 38px;
+            }
+
+            .about {
+                flex-direction: column;
+            }
+
+            .about img {
+                width: 100%;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>🌳 Green Valley Park</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#attractions">Attractions</a></li>
+            <li><a href="#timing">Timings</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Welcome to Green Valley Park</h1>
+
+            <p>
+                A peaceful place to relax, explore and enjoy nature.
+            </p>
+
+            <a href="#attractions" class="btn">
+                Explore Park
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about">
+
+        <div class="section-title">
+            <h2>About Our Park</h2>
+            <p>Discover nature in the heart of the city.</p>
+        </div>
+
+        <div class="about">
+
+            <img
+                src="https://images.unsplash.com/photo-1500534623283-312aade485b7"
+                alt="Beautiful park"
+            >
+
+            <div class="about-text">
+
+                <h2>Nature • Peace • Adventure</h2>
+
+                <p>
+                    Green Valley Park is a beautiful recreational space
+                    designed for families, children and nature lovers.
+                    Visitors can enjoy green gardens, walking paths,
+                    playgrounds and peaceful surroundings.
+                </p>
+
+                <br>
+
+                <p>
+                    Whether you want to spend time with your family,
+                    exercise in the morning or simply relax surrounded
+                    by nature, our park has something for everyone.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Attractions -->
+    <section id="attractions">
+
+        <div class="section-title">
+            <h2>Park Attractions</h2>
+            <p>Things you can enjoy at the park</p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1473445361085-b9a07f55608b"
+                    alt="Garden"
+                >
+
+                <div class="card-content">
+
+                    <h3>🌺 Botanical Garden</h3>
+
+                    <p>
+                        Explore beautiful flowers, plants and
+                        peaceful green spaces.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1596464716127-f2a82984de30"
+                    alt="Children playground"
+                >
+
+                <div class="card-content">
+
+                    <h3>🛝 Kids Playground</h3>
+
+                    <p>
+                        A safe and fun playground where children
+                        can play and enjoy outdoor activities.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5"
+                    alt="Walking path"
+                >
+
+                <div class="card-content">
+
+                    <h3>🚶 Walking Track</h3>
+
+                    <p>
+                        Enjoy a refreshing walk or morning exercise
+                        along our beautiful walking tracks.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Timings -->
+    <section class="timing" id="timing">
+
+        <div class="section-title">
+
+            <h2>Park Timings</h2>
+
+            <p>Plan your visit with us</p>
+
+        </div>
+
+        <div class="timing-box">
+
+            <p><strong>Monday - Friday:</strong> 6:00 AM - 8:00 PM</p>
+
+            <p><strong>Saturday - Sunday:</strong> 5:30 AM - 9:00 PM</p>
+
+            <p><strong>Entry Fee:</strong> ₹20 per person</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+
+        <div class="section-title">
+
+            <h2>Contact Us</h2>
+
+            <p>We would love to hear from you.</p>
+
+        </div>
+
+        <p>📍 Green Valley Park, City Center</p>
+
+        <p>📞 +91 98765 43210</p>
+
+        <p>📧 info@greenvalleypark.com</p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Green Valley Park. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
